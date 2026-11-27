@@ -13,6 +13,7 @@ import Pantry from './screens/Pantry'
 import Picker from './screens/Picker'
 import { ConfirmSheet, ShopItemSheet, TypeSheet } from './screens/Sheets'
 import FoodSearch from './screens/FoodSearch'
+import ImportMeal from './screens/ImportMeal'
 import Restock from './screens/Restock'
 import Shop from './screens/Shop'
 import Week from './screens/Week'
@@ -65,6 +66,7 @@ export default function App() {
     shop: <Shop />,
     restock: <Restock />,
     foodSearch: <FoodSearch />,
+    importMeal: <ImportMeal />,
     goals: <Goals />,
     builder: <Builder />,
     picker: <Picker />,

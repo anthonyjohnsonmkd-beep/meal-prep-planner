@@ -1,4 +1,4 @@
-import { ChevronRight, Copy, Plus, Refrigerator } from 'lucide-react'
+import { ChevronRight, ClipboardPaste, Copy, Plus, Refrigerator } from 'lucide-react'
 import { useState } from 'react'
 import { BackButton, MacroChips, Nav, Page, TYPE_ICON } from '../components/ui'
 import { TYPES, typeInfo } from '../lib/constants'
@@ -72,10 +72,15 @@ export default function Library({ adding }: { adding: boolean }) {
 
       <Page>
         <main className="px-4 pt-4 space-y-3">
-          <button type="button" aria-pressed={onlyCanMake} onClick={() => setOnlyCanMake((v) => !v)}
-            className={`tap h-10 px-4 rounded-full text-[13px] font-bold inline-flex items-center gap-2 ${onlyCanMake ? 'btn-dark' : 'soft'}`}>
-            <Refrigerator size={16} />What can I make?{onlyCanMake ? ` · ${list.length}` : ''}
-          </button>
+          <div className="flex gap-2 flex-wrap">
+            <button type="button" aria-pressed={onlyCanMake} onClick={() => setOnlyCanMake((v) => !v)}
+              className={`tap h-10 px-4 rounded-full text-[13px] font-bold inline-flex items-center gap-2 ${onlyCanMake ? 'btn-dark' : 'soft'}`}>
+              <Refrigerator size={16} />What can I make?{onlyCanMake ? ` · ${list.length}` : ''}
+            </button>
+            <button type="button" onClick={() => go('importMeal')} className="tap h-10 px-4 rounded-full text-[13px] font-bold inline-flex items-center gap-2 soft">
+              <ClipboardPaste size={16} />Paste a meal
+            </button>
+          </div>
           <button type="button" className="tap w-full rounded-[22px] border-2 border-dashed border-forest-700/40 bg-white/60 p-4 flex items-center gap-3 text-left" onClick={newMeal}>
             <div className="w-12 h-12 rounded-[16px] btn-dark flex items-center justify-center shrink-0"><Plus size={24} /></div>
             <div className="flex-1">

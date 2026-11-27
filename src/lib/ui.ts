@@ -3,7 +3,7 @@ import { todayKey } from './dates'
 import type { Category, Item, MealType, MicroKey, Unit } from './types'
 
 export type Tab = 'home' | 'week' | 'library' | 'pantry' | 'shop'
-export type ScreenName = Tab | 'goals' | 'libraryAdd' | 'builder' | 'picker' | 'ingForm' | 'entry' | 'restock' | 'foodSearch'
+export type ScreenName = Tab | 'goals' | 'libraryAdd' | 'builder' | 'picker' | 'ingForm' | 'entry' | 'restock' | 'foodSearch' | 'importMeal'
 
 export interface MealDraft {
   id: string | null
